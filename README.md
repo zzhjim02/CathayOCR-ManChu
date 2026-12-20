@@ -52,6 +52,8 @@
 | `CathayOCR 满文专版0.3.0_便携版.zip` | ≈ 354 MB | 解压到任意文件夹（U 盘 / 网盘目录均可），双击 `CathayOCR 满文版.exe` 即用，不写注册表 |
 | 📦 百度网盘（备用下载） | — | 👉 [https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`），GitHub 下载慢时可用 |
 
+> ℹ️ GitHub 的附件名不能带中文（会被自动去掉），所以从 Releases 下载下来的文件名是 `CathayOCR.0.3.0_.exe` / `CathayOCR.0.3.0_.zip`，**内容完全一样**（Release 页面上显示的是中文名）；想保留中文文件名可用上方百度网盘，或下载后自行重命名。
+
 > ⚠️ **GitHub 仓库里没有可执行程序与模型**：ONNX 模型 145 MB、Vulkan 引擎 142 MB、便携 Python 1.1 GB 都超过 GitHub 单文件 100 MB 限制，全部随上面两个成品包分发。**只想要软件就下 Release，不用 clone 仓库。**
 
 ---
