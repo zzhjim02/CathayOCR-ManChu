@@ -50,6 +50,7 @@
 |---|---|---|
 | `CathayOCR 满文专版0.3.0_安装包.exe` | ≈ 388 MB | 图形安装向导（青墨绿 + 暖金，同 Cathay 全家桶安装程序外观），默认装到用户目录，无需管理员权限；自动建开始菜单 / 桌面快捷方式，可在「应用和功能」卸载 |
 | `CathayOCR 满文专版0.3.0_便携版.zip` | ≈ 354 MB | 解压到任意文件夹（U 盘 / 网盘目录均可），双击 `CathayOCR 满文版.exe` 即用，不写注册表 |
+| 📦 百度网盘（备用下载） | — | 👉 [https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`），GitHub 下载慢时可用 |
 
 > ⚠️ **GitHub 仓库里没有可执行程序与模型**：ONNX 模型 145 MB、Vulkan 引擎 142 MB、便携 Python 1.1 GB 都超过 GitHub 单文件 100 MB 限制，全部随上面两个成品包分发。**只想要软件就下 Release，不用 clone 仓库。**
 
@@ -74,6 +75,8 @@
 3. 点 **▶ 开始识别** → 输出文件写到源文件旁（或你指定的目录）→ 点「📂 打开输出目录」。
 
 系统要求：Windows 10/11 64 位；满文识别无独显也能跑。混合处理模式的第二语言识别另需 Vulkan 显卡（无独显时自动退回 ncnn CPU，较慢但可用）。
+
+> 📦 备用下载：[百度网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`）。
 
 ---
 
