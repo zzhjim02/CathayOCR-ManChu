@@ -26,7 +26,7 @@
 
 | 致谢对象 | 具体内容 |
 |---|---|
-| **Prof. Michael Yan Hon Chung（Yan Hon Michael Chung，鍾延漢）** | HKUST 人文学部数字人文学助理教授，该 Manchu OCR 研究团队的负责人（hmichung@ust.hk） |
+| **Prof. Michael Yan Hon Chung（Yan Hon Michael Chung）** | HKUST 人文学部数字人文学助理教授，该 Manchu OCR 研究团队的负责人（hmichung@ust.hk） |
 | **Donghyeok Choi** | 论文合作者，香港浸会大学 History, Religious and Philosophy Academy（dhchoi@hkbu.edu.hk） |
 | **HKUST Digital Humanities Initiative（DHI）** | 项目支持方，由人文学部与李兆基图书馆共同发起；平台 manchu.ai 已软发布，免费提供在线满文 OCR 与数字档案（联系：dhi@ust.hk） |
 | **Manchu OCR Lite 的作者与工程实现** | `ocr.manchu.ai` 网页端所用的合并 ONNX 模型（`manchu-ocr-lite-v4a`）：BQTZ YOLOv8m 词框检测 + Aocha-CRNN（checkpoint-441940）识别，以及网页端的 CTC 解码、穆麟德转写、阅读顺序（`order.js`）等后处理逻辑。本专版的 `manchu_order.py` 即其阅读顺序算法的 Python 移植 |
