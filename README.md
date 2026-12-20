@@ -44,6 +44,8 @@
 
 ## 📥 下载（v0.3.0 测试版）
 
+> 🔙 **不是满文文献？** 中文等常见语言请回 [CathayOCR 主仓库](https://github.com/zzhjim02/CathayOCR)（[Releases](https://github.com/zzhjim02/CathayOCR/releases/latest)）；本专版只做满文 / 满汉合璧。
+
 到 **[Releases / v0.3.0](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)** 下载，二选一即可（内容完全一致，均免安装运行环境、支持中文路径、纯本地不联网）：
 
 | 文件 | 大小 | 说明 |
