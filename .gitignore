@@ -1,0 +1,21 @@
+# 大体积二进制不入库（见 Releases）
+models/
+ncnn/
+portapython/
+安装包/
+*.onnx
+*.exe
+*.zip
+*.7z
+
+# 运行与打包产物
+logs/
+_dev/
+_pkg/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.csv
+*_result.txt
+*_layered.pdf
