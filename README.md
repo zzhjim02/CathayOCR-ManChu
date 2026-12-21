@@ -44,7 +44,7 @@
 
 ## 📥 下载（v0.3.0 测试版）
 
-> 🔙 **文献里没有满文？** 更推荐 [CathayOCR 主仓库](https://github.com/zzhjim02/CathayOCR)（[Releases](https://github.com/zzhjim02/CathayOCR/releases/latest)）；本专版以满文为主，除满汉合璧外也支持中 / 日 / 英等**其他语言与满文混排**（开「混合处理模式」）。
+> 🔙 **如何选择？** 需要全面功能选 [CathayOCR Pro v1.4.1](https://github.com/zzhjim02/CathayOCR)；只需满文核心功能选本专版。二者均支持 **V6 语言与满文混合识别**。本专版以满文为主，保留核心识别与 PDF 导出；Pro 1.4.1 另含 VL1.8 等完整引擎与高级选项。
 
 到 **[Releases / v0.3.0](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)** 下载，二选一即可（内容完全一致，均免安装运行环境、支持中文路径、纯本地不联网）：
 
